@@ -1,6 +1,4 @@
-
-
-**### # 🌟 Ingeniería de Requerimientos: La Fundación de Proyectos de Éxito 🚀**
+#🌟 Ingeniería de Requerimientos: La Fundación de Proyectos de Éxito 🚀
 
 ¡Bienvenidos a la Wiki de Ingeniería de Requerimientos! 🎉 Aquí es donde comienza la magia, donde las ideas abstractas se convierten en realidades tangibles y los sueños de los usuarios se transforman en soluciones de software que superan expectativas.
 
